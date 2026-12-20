@@ -3,7 +3,6 @@
 CS @ Johns Hopkins. ML systems, sports analytics, and software.
 
 Currently working on [Mabillon](https://getmabillon.com) & [LineupOptimization](https://www.lineupoptimization.com/).<br />
-Previously at Werfen.
 
 
 #### Selected Work
